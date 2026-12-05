@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Engineer Roadmap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app">
+    <header id="topbar">
+      <button id="btn-menu" class="hamburger" title="Show the whole data engineering roadmap" aria-label="Open roadmap menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <a class="brand" href="#/"><span class="logo">◆</span> <span id="page-title">Data Engineer Roadmap</span> <span class="sub" id="page-sub"></span></a>
+      <nav id="quick-tabs">
+        <a href="#/" data-page="home">🗺 Home</a>
+        <a href="#/sql" data-page="sql">🐘 SQL</a>
+        <a href="#/python" data-page="python">🐍 Python</a>
+      </nav>
+      <div class="progress-wrap" title="Topics completed on this page">
+        <div class="progress-bar"><div id="progress-fill"></div></div>
+        <span id="progress-text">0 / 0</span>
+      </div>
+      <div class="tools">
+        <input id="search" placeholder="Search this page…  ( / )" autocomplete="off" />
+        <button id="btn-fit" title="Fit roadmap to screen">⤢ Fit</button>
+        <button id="btn-zoom-out" title="Zoom out">−</button>
+        <button id="btn-zoom-in" title="Zoom in">+</button>
+        <button id="btn-reset-layout" title="Put boxes back in default positions">↺ Layout</button>
+        <button id="btn-toggle-lab" title="Show / hide the side panel">Panel</button>
+      </div>
+    </header>
+    <div id="scrim"></div>
+    <aside id="sidebar" aria-hidden="true"></aside>
+    <main id="pages"></main>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
